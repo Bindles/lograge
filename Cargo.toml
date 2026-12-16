@@ -1,0 +1,13 @@
+[package]
+name = "lograge"
+version = "0.1.0"
+edition = "2021"
+rust-version = "1.85"
+license = "MIT"
+authors = ["Bindles"]
+description = "Single-line request logs shaped like the lograge gem: base fields, parameter filtering, custom fields and level mapping."
+repository = "https://github.com/Bindles/lograge"
+homepage = "https://bindles-rust-ports-7k5h3q.freebuff.site/docs/lograge"
+readme = "README.md"
+keywords = ["rustports", "rust", "rails"]
+categories = ["development-tools"]
