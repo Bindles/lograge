@@ -25,8 +25,6 @@ Not on crates.io yet. Use a git dependency:
 lograge = { git = "https://github.com/Bindles/lograge" }
 ```
 
-Not on crates.io yet. Use a path dependency:
-
 Zero dependencies.
 
 ## Quick start
